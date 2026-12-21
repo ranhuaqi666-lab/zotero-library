@@ -5,14 +5,18 @@
     "zotero_library": "My Library (user, libraryID=1)",
     "collections": ["铝钢激光熔钎焊 (X3UCVUBA)"]
   },
-  "items_synced": 101,
+  "items_synced": 102,
   "counts_by_type": {
-    "article": 97,
+    "article": 98,
     "misc": 2,
     "phdthesis": 1,
     "inproceedings": 1
   },
   "files": ["library.bib", "references.md"],
   "attachments_synced": false,
+  "history": [
+    "2026-12-21 首次全量同步：101 条",
+    "2026-12-21 第二次同步：新增 ZrB2-SiC-C/GH99 高熵合金钎焊 1 条（I9Z39F7T），回填 4 条缺失元数据（2T4NEKVS/GMCGZCBA/ZIJ7KKZL/HKT32UZA），共 102 条"
+  ],
   "note": "下次同步时以此为基线做增量（按 dateAdded 晚于 last_sync 的条目）"
 }
